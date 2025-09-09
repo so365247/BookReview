@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;700&display=swap');
+
+:root {
+    --font-serif: 'Marcellus', serif;
+    --font-sans: 'Inter', 'Pretendard', sans-serif;
+
+    --color-background: #fdfbf6;
+    --color-container: #ffffff;
+    --color-text-primary: #3c3c3c;
+    --color-accent: #8d7b68;
+    --color-placeholder-bg: #a99985;
+    --color-footer-bg: #333333;
+    --color-footer-text: #eaeaea;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    background-image: url('/images/hanji-background.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
